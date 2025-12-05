@@ -47,7 +47,6 @@ button{
      url('https://github.com/lucasbeskow/clock/blob/main/forest.jpg?raw=true') 50% / cover no-repeat;
 }
 
-
 .btn-link{
     font-size: 1.4rem;
     font-weight: 700;
@@ -74,4 +73,46 @@ button{
 
 .hidden{
     display: none;
+}
+
+
+@media (max-width: 992px){
+
+    html{
+        font-size: 14px;
+    }
+
+    .container{
+        flex-direction: column;
+    }
+
+    .counter__box,
+    .timer{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .timer h1,
+    .timer div{
+        text-align: center;
+    }
+
+    .timer{
+        position: fixed;
+        height: 80%;
+        padding-bottom: 50px;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+
+    .btn-link, 
+    .btn-large{
+        font-size: 1.2rem;
+    }
+
+    .btn-large{
+        width: 100%;
+    }
 }

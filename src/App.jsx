@@ -4,7 +4,7 @@ import './App.css'
 
 import Button from './components/button'
 import Timer from './components/timer'
-import Counter from './components/counter';
+import TasksSection from './components/task-section';
 
 
 function App() {
@@ -14,16 +14,23 @@ function App() {
 
   const timerRef = useRef(null);
 
-  // Inicializa o timer apenas uma vez
+  const defaultTimes = {
+    pomodoro: "25:00",
+    curta: "05:00",
+    longa: "15:00"
+  };
+
   useEffect(() => {
     timerRef.current = new TimerLib();
   }, []);
 
   const startTimer = () => {
     if (timerRef.current) {
+      const [minutes, seconds] = time.split(':').map(Number);
+
       timerRef.current.start({
         countdown: true,
-        startValues: { minutes: time },
+        startValues: { minutes, seconds },
       });
 
       timerRef.current.addEventListener('secondsUpdated', () => {
@@ -34,6 +41,7 @@ function App() {
     }
   };
 
+
   const pauseTimer = () => {
     timerRef.current.pause();
     setIsRunning(false);
@@ -41,12 +49,9 @@ function App() {
 
   const stopTimer = () => {
     timerRef.current.stop();
-    setTime('25:00');
+    setTime(defaultTimes[cycle]);
     setIsRunning(false);
   };
-
-  const frutas = ["Maça", "Laranja", "Uva"];
-
 
   return (
     <>
@@ -74,17 +79,7 @@ function App() {
             </div>
         </div>
 
-        <div className='counter__box'>
-
-          <Counter />
-
-          <br />
-          <br />
-          <br />
-
-          <Counter />
-
-        </div>
+        <TasksSection />
 
       </div>
     </>

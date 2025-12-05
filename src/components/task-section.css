@@ -1,0 +1,109 @@
+.tasks {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  padding: 24px 72px;
+  font-family: "Inter", sans-serif;
+}
+
+.tasks__header {
+  padding: 24px 0;
+}
+
+.tasks__header h2 {
+  margin: 0;
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.tasks__header button {
+  float: right;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tasks__list {
+  flex-grow: 1;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.tasks__list li {
+  display: flex;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.tasks__list--card li {
+  padding: 18px 12px;
+  margin: 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.tasks__list li > label {
+  flex-grow: 1;
+  padding: 4px 8px;
+}
+
+.tasks__list li input[type="checkbox"]:checked + label {
+  text-decoration: line-through;
+}
+
+.new-task-input,
+.tasks__list li > input[type="text"] {
+  width: 100%;
+  padding: 4px;
+  margin-left: 8px;
+  font-size: 1rem;
+  border: none;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-alt {
+  background-color: #9EE200;
+  border: 1px solid #9EE200;
+}
+
+.btn-active,
+.btn-link:hover {
+  background-color: black;
+  color: white;
+}
+
+@media (max-width: 992px){
+
+  .tasks{
+      width: 100%;
+      padding: 20px;
+      position: relative;
+      top: 80%;
+      margin-top: -16px;
+      background: #fff;
+      border-radius: 16px;
+      z-index: 99;
+  }
+
+  .tasks__header h2{
+      font-size: 1.6rem;
+  }
+
+  .btn-link{
+      font-size: 1.2rem;
+  }
+}

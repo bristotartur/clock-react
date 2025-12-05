@@ -1,16 +1,33 @@
-# React + Vite
+# Clock - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de portabilidade do app Clock feito com React.
 
-Currently, two official plugins are available:
+## Instalação
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Clone o repositório do projeto:
 
-## React Compiler
+```bash
+git clone https://github.com/bristotartur/clock-react.git
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Abra seu terminal de preferência na pasta raiz do projeto e instale as dependências:
 
-## Expanding the ESLint configuration
+```bash
+npm i
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Certifique-se de possuir o Node.js para poder instalar as dependências necessárias. Caso não possua, instale a versão mais recente no [site oficial](https://nodejs.org/en/download).
+
+## Rodando o projeto
+
+Com as dependências instaladas, basta rodar o projeto:
+
+```bash
+npm run dev
+```
+
+O projeto estará disponível em `http://localhost:5173/`.
+
+## Créditos
+
+Trabalho realizado por [Artur da Rosa Bristot](https://www.linkedin.com/in/bristotartur/) e [Felipe Rosseto da Silva](https://www.linkedin.com/in/felipp2t/).

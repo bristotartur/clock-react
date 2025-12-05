@@ -1,16 +1,46 @@
-
-.counter{
+.counter {
     flex-grow: 1;
     align-content: center;
 }
 
-.clock{
+.clock {
     font-size: 8rem;
     font-weight: 900;
 }
 
-.cicle{
+.cicle {
     font-size: 1.6rem;
     font-weight: 700;
     padding: 16px;
+}
+
+.btn-large {
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 36px;
+}
+
+@media (max-width: 992px) {
+    .clock {
+        font-size: 6rem;
+        text-align: center;
+    }
+
+    .cicle {
+        text-align: center;
+    }
+
+    .btn-large {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .clock {
+        font-size: 5rem;
+    }
+
+    .btn-large {
+        font-size: 24px;
+    }
 }
